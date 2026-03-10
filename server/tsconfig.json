@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",         // Soporta async/await y todo lo moderno de JS
+    "module": "commonjs",       // El estándar que Node ha usado toda la vida
+    "outDir": "./dist",
+    "rootDir": "./src",            // Como estás dentro de /server, esto es correcto
+    "strict": true,             // Para que el recruiter vea que usas TS de verdad
+    "esModuleInterop": true,    // Vital para importar Express sin errores
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
